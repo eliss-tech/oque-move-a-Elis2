@@ -1,0 +1,281 @@
+* {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #91B9DD;
+  color: #2d134b;
+  overflow-x: hidden;
+}
+header {
+  background-color: #B05f71;
+  max-height: 100px;
+  overflow: hidden;
+  display: flex;
+  top: 0px;
+}
+h1, h2 {
+  font-family: "Kranky", serif;
+  font-weight: bold;
+  display: block;
+  font-size: clamp(1.6rem, 3vw, 2.5rem);
+  margin-block-start: 0.83rem;
+  margin-block-end: 0.83rem;
+  unicode-bidi: isolate;
+}
+h3, h4, p, li {
+  font-family: "Unkempt", cursive;
+  font-weight: 400;
+  font-style: normal;
+  display: block;
+}
+p {
+  font-size: clamp(0.9rem, 1.5vw, 1.05rem);
+  line-height: 1.4;
+}
+.segundoh {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  list-style: none;
+  text-decoration: none;
+  color: #7933c9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.segundoh ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(15px, 8vw, 150px);
+}
+.segundoh li {
+  color: #7933c9;
+}
+.segundoh li:hover {
+  color: #2d134b;
+}
+a {
+  position: relative;
+  font-weight: bold;
+  text-decoration: none;
+  color: #7933c9;
+}
+a::before {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background-color: #2d134b;
+  bottom: 0;
+  left: 0;
+  transform-origin: right;
+  transform: scaleX(0);
+  transition: transform .3s ease-in-out;
+}
+a:hover::before {
+  transform-origin: left;
+  transform: scaleX(1);
+}
+.imgtipo1 {
+  background-image: url('/imagens/retangulorosa.png');
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  display: inline-block;
+  padding: 15px;
+  border-radius: 15px;
+  max-width: 100%;
+}
+.imgtipo1 img {
+  display: block;
+  max-width: min(220px, 80vw);
+  max-height: 220px;
+  width: auto;
+  height: auto;
+  border-radius: 15px;
+}
+.imgtipo2 {
+  background-image: url('/imagens/retaguloroxo.png');
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  display: inline-block;
+  padding: 40px 14px 38px 14px;
+  margin: -18px 0;
+  max-width: 100%;
+}
+.imgtipo2 img {
+  display: block;
+  max-width: min(220px, 80vw);
+  max-height: 220px;
+  width: auto;
+  height: auto;
+  border-radius: 30px 36px;
+}
+.oqesra {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 35px;
+}
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 5px;
+}
+.imgtxt1 {
+  background-image: url('/imagens/bordadelaço.png');
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 14% 2% 9% 2%;
+  display: flex;
+  width: 90%;
+  max-width: 35em;
+  max-height: 10em;
+  margin: 0 auto;
+}
+.imgtxt2 {
+  background-image: url('/imagens/bordaflourish.png');
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 88%;
+  max-width: 38em;
+  min-height: auto;
+  padding: 6% 4% 9% 4%;
+  margin: 25px auto;
+  gap: 6px;
+}
+.imgtxt3 {
+  background-image: url('/imagens/imagemcomlacos.png');
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 90%;
+  max-width: 42em;
+  min-height: auto;
+  padding: 20% 4% 26% 6%;
+  margin: 25px auto;
+}
+.imgtxt4 {
+  background-image: url('/imagens/bordavermelha.png');
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 88%;
+  max-width: 36em;
+  min-height: auto;
+  padding: 1% 2% 2% 3%;
+  margin: 25px auto;
+  gap: 6px;
+  border-radius: 20px;
+}
+.imgtxt2 p,
+.imgtxt3 p,
+.imgtxt4 p {
+  width: 100%;
+  max-width: 100%;
+  font-size: 0.9rem;
+  line-height: 1.35;
+  margin: 0;
+}
+.ladoalado {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 15px;
+  width: 100%;
+  padding: 0 2%;
+}
+@media (min-width: 801px) {
+  .ladoalado .imgtxt4 {
+    width: 31%;
+    max-width: 36em;
+    margin: 25px 0;
+  }
+  .ladoalado .imgtxt2 {
+    width: 31%;
+    max-width: 38em;
+    margin: 25px 0;
+  }
+  .ladoalado .imgtxt3 {
+    width: 31%;
+    max-width: 42em;
+    margin: 25px 0;
+  }
+}
+@media (max-width: 768px) {
+  .imgtxt1 {
+    width: 95%;
+    padding: 18% 4% 11% 4%;
+  }
+  .imgtxt2 {
+    width: 95%;
+    padding: 9% 11% 10% 11%;
+  }
+  .imgtxt3 {
+    width: 95%;
+    padding: 11% 10% 11% 14%;
+  }
+  .imgtxt4 {
+    width: 95%;
+    padding: 7% 8% 9% 8%;
+  }
+}
+@media (max-width: 480px) {
+  header {
+    max-height: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 8px;
+  }
+  .segundoh ul {
+    gap: 12px;
+    padding: 6px 10px;
+  }
+  .oqesra {
+    gap: 20px;
+  }
+  .imgtxt2 p,
+  .imgtxt3 p,
+  .imgtxt4 p {
+    font-size: 0.82rem;
+  }
+}
+footer {
+  background-color: #B05f71;
+  color: #2d134b;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 15px 20px;
+  margin-top: 30px;
+  gap: 4px;
+}
+footer h3 {
+  font-family: "Kranky", serif;
+  font-weight: bold;
+  font-size: clamp(1.2rem, 2vw, 1.6rem);
+}
