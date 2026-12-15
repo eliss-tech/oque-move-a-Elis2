@@ -81,7 +81,7 @@ a:hover::before {
   transform: scaleX(1);
 }
 .imgtipo1 {
-  background-image: url('/imagens/retangulorosa.png');
+  background-image: url('./imagens/retangulorosa.png');
   background-repeat: no-repeat;
   background-size: 100% 100%;
   display: inline-block;
@@ -98,7 +98,7 @@ a:hover::before {
   border-radius: 15px;
 }
 .imgtipo2 {
-  background-image: url('/imagens/retaguloroxo.png');
+  background-image: url('./imagens/retaguloroxo.png');
   background-repeat: no-repeat;
   background-size: 100% 100%;
   display: inline-block;
@@ -128,7 +128,7 @@ a:hover::before {
   gap: 5px;
 }
 .imgtxt1 {
-  background-image: url('/imagens/bordadelaço.png');
+  background-image: url('./imagens/bordadelaço.png');
   background-size: 100% 100%;
   background-repeat: no-repeat;
   align-items: center;
@@ -142,7 +142,7 @@ a:hover::before {
   margin: 0 auto;
 }
 .imgtxt2 {
-  background-image: url('/imagens/bordaflourish.png');
+  background-image: url('./imagens/bordaflourish.png');
   background-size: 100% 100%;
   background-repeat: no-repeat;
   display: flex;
@@ -158,7 +158,7 @@ a:hover::before {
   gap: 6px;
 }
 .imgtxt3 {
-  background-image: url('/imagens/imagemcomlacos.png');
+  background-image: url('./imagens/imagemcomlacos.png');
   background-size: 100% 100%;
   background-repeat: no-repeat;
   display: flex;
@@ -173,7 +173,7 @@ a:hover::before {
   margin: 25px auto;
 }
 .imgtxt4 {
-  background-image: url('/imagens/bordavermelha.png');
+  background-image: url('./imagens/bordavermelha.png');
   background-size: 100% 100%;
   background-repeat: no-repeat;
   display: flex;
